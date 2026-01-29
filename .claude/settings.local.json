@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "WebSearch",
+      "Bash($TEMP_DIR = \"C:\\\\Temp\\\\GFIntegration\")",
+      "Bash(New-Item -ItemType Directory -Force -Path $TEMP_DIR)",
+      "Bash($PROJECT_DIR = \"C:\\\\杂项\\\\GFAsset\\\\GFAssetDemo\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\GameFramework\\\\Runtime\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\GameFramework\\\\Editor\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\UnityGameFramework\\\\Runtime\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\UnityGameFramework\\\\Editor\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\GameFrameworkScripts\\\\Scripts\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\Resources\\\\GameFramework\\\\Config\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"$PROJECT_DIR\\\\Assets\\\\StreamingAssets\\\\AssetBundles\")",
+      "Bash(git clone:*)",
+      "Bash(ping:*)",
+      "Bash(curl:*)",
+      "Bash(GIT_CURL_VERBOSE=1 GIT_TRACE=1 git clone:*)",
+      "Bash(xargs:*)"
+    ]
+  }
+}
